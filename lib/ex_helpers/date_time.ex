@@ -29,6 +29,7 @@ defmodule ExHelpers.DateTime do
   @patterns [
     "{YYYY}-{M}-{D}T{h24}:{m}:{s}{ss}Z",
     "{YYYY}-{M}-{D}T{h24}:{m}:{s}",
+    "{YYYY}-{M}-{D}T{h24}-{m}-{s}",
     "{D}.{M}.{YYYY}",
     "{YYYY}-{M}-{D}",
     "{YYYY}-{M}-{D} {h24}:{m}:{s}",

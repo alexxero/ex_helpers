@@ -10,6 +10,7 @@ defmodule DateTimeTest do
     end
     test "should parse datetime by default patterns" do
       assert to_date("2019-11-12 00:11:11") == ~D[2019-11-12]
+      assert to_date("2024-01-29T19-50-41") == ~D[2024-01-29]
       assert to_date("20201230180000") == ~D[2020-12-30]
     end
     test "should return nil for any non-datetime binary or other types" do
